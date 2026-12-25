@@ -1,0 +1,9 @@
+# Secrets & signing keys — NEVER commit these
+*.jks
+*.keystore
+*.p12
+*.pfx
+keystore.properties
+local.properties
+.env
+*.secret

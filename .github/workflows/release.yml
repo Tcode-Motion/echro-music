@@ -1,0 +1,32 @@
+name: Publish Echro Music Release
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish-release:
+    name: Publish APK, EXE & MSI Release Assets
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Collect release binaries
+        run: |
+          mkdir -p dist
+          find releases -type f \( -name "*.apk" -o -name "*.exe" -o -name "*.msi" \) -exec cp {} dist/ \;
+          ls -lh dist/
+
+      - name: Create GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          generate_release_notes: true
+          files: dist/*
+
