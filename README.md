@@ -12,9 +12,15 @@
   <a href="https://apps.microsoft.com/detail/9N553GNVLMSB">
     <img src="https://img.shields.io/badge/Microsoft_Store-Get_for_Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Get Echro Music from the Microsoft Store" />
   </a>
-  <a href="https://github.com/Tcode-Motion/echro-music/raw/main/releases/android/echro-music-v1.0.0-arm64-v8a.apk">
-    <img src="https://img.shields.io/badge/Android_APK-Download_v1.0.0_(14.55_MB)-C4182A?style=for-the-badge&logo=android&logoColor=white" alt="Download the Android APK" />
+  <a href="https://github.com/Tcode-Motion/echro-music/releases/latest/download/echro-music-v1.0.0-arm64-v8a.apk">
+    <img src="https://img.shields.io/badge/Direct_Download-Android_APK_v1.0.0_(14.55_MB)-C4182A?style=for-the-badge&logo=android&logoColor=white" alt="Direct download latest Android APK" />
   </a>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/iOS-Coming_Soon-555555?style=flat-square&logo=apple&logoColor=white" alt="iOS Coming Soon" />
+  <img src="https://img.shields.io/badge/macOS-Coming_Soon-555555?style=flat-square&logo=apple&logoColor=white" alt="macOS Coming Soon" />
+  <img src="https://img.shields.io/badge/Linux-Coming_Soon-555555?style=flat-square&logo=linux&logoColor=white" alt="Linux Coming Soon" />
 </p>
 
 <p>
@@ -203,13 +209,27 @@ Many modern music apps wrap an entire web browser (Electron or WebView) just to 
 
 ## Download
 
-| Platform | Package | Get It |
-| :--- | :--- | :--- |
-| **Windows 10 / 11** | Microsoft Store app, automatic updates (`9N553GNVLMSB`) | [Open Microsoft Store](https://apps.microsoft.com/detail/9N553GNVLMSB) |
-| **Windows 10 / 11** | Direct installer (`.exe` / `.msi`), coming to Releases | [Browse releases/windows](releases/windows/) |
-| **Android 8.0+ (`arm64-v8a`)** | Signed release APK, **`14.55 MB`** | [Download v1.0.0](https://github.com/Tcode-Motion/echro-music/raw/main/releases/android/echro-music-v1.0.0-arm64-v8a.apk) |
+<p align="center">
+  <a href="https://apps.microsoft.com/detail/9N553GNVLMSB">
+    <img src="https://img.shields.io/badge/Download_on-Microsoft_Store_(Windows)-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download from Microsoft Store" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Tcode-Motion/echro-music/releases/latest/download/echro-music-v1.0.0-arm64-v8a.apk">
+    <img src="https://img.shields.io/badge/Direct_Download-Latest_Android_APK-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Direct download latest Android APK" />
+  </a>
+</p>
 
-> **Android install:** download the APK, open it on your phone, and allow *Install unknown apps* if prompted.
+| Platform | Package / Status | Direct Link |
+| :--- | :--- | :--- |
+| **Windows 10 / 11** | Microsoft Store app, automatic updates (`9N553GNVLMSB`) | [**Download from Microsoft Store →**](https://apps.microsoft.com/detail/9N553GNVLMSB) |
+| **Windows 10 / 11** | Direct installer (`.exe` / `.msi`), coming to Releases | [Browse releases/windows](releases/windows/) |
+| **Android 8.0+ (`arm64-v8a`)** | Signed release APK, **`14.55 MB`** | [**Direct Download APK (v1.0.0) →**](https://github.com/Tcode-Motion/echro-music/releases/latest/download/echro-music-v1.0.0-arm64-v8a.apk) |
+| **iOS (iPhone & iPad)** | *Coming soon* | ⏳ In roadmap |
+| **macOS** | *Coming soon* | ⏳ In roadmap |
+| **Linux** | *Coming soon* | ⏳ In roadmap |
+
+> **Android install:** click **Direct Download APK** above, open `echro-music-v1.0.0-arm64-v8a.apk` on your phone, and allow *Install unknown apps* if prompted.  
+> **Windows install:** click **Download from Microsoft Store** above (or open `ms-windows-store://pdp/?ProductId=9N553GNVLMSB` directly in the Store app).
 
 ### Verify Your Download
 
